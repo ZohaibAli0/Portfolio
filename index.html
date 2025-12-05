@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://kit.fontawesome.com/2db8998a6c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!---------Header Section---------->
+    <img class="image-gradient" src="img/gradient.png" alt="gradient">
+    <div class="layer-blur"></div>
+
+    <div class="container">
+        <header class="container2">
+            <h1 data-aos="fade-down" data-aos-duration ="1500" class="logo">PORTFOLIO</h1>
+
+            <nav>
+              <ul id="sidemenu">
+                  <li><a data-aos="fade-down" data-aos-duration ="1500"  href="#">Home</a></li>
+                  <li><a data-aos="fade-down" data-aos-duration ="1500"  href="#about">About</a></li>
+                  <li><a data-aos="fade-down" data-aos-duration ="1500" href="#services">Services</a></li>
+                  <li><a data-aos="fade-down" data-aos-duration ="1500" href="#work">My Work</a></li>
+                  <li><a data-aos="fade-down" data-aos-duration ="1500"  href="#contact">Contact</a></li>
+                  <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+              </ul>
+              
+              <i class="fa-solid fa-bars"  onclick="openmenu()"></i>
+            </nav>
+
+   
+        </header>
+
+        <main>
+            <div class="content">
+                <div data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="1500" class="tag-box">
+                    <div class="tag">INTRODUCING &wedbar;</div>
+                </div>
+
+                <h1 data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="2000"  >Passionate IT Enthusiast <br><span class="he">Developer & Problem Solver </span></h1>
+
+                <p data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="2500"   class="description">
+                    <i>"The future belongs to those who believe in the beauty of their dreams."
+— Eleanor Roosevelt</i>
+
+                </p>
+
+                <div data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="3000"  class="buttons">
+                    <a href="#work" class="btn-get-started">Projects &gt;</a>
+                    <a href="#about" class="btn-signing-main">Get Started &gt;</a>
+                </div>
+            </div>
+        </main>
+        <spline-viewer data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="3000"  class="robot-3d" url="https://prod.spline.design/4T-fqghFfX6nfprI/scene.splinecode"></spline-viewer>
+
+        </div>
+      
+        <!----------About Section------------>
+
+    <div data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="3000" id="about">
+        <div class="container">
+          <div class="row">
+            <div class="about-col-1">
+              <img  src="img/photo.PNG" alt="">
+            </div>
+            <div class="about-col-2">
+              <h1 class="sub-title">About Me</h1>
+              <p>Third-year IT student at Nihon International IT College in Tokyo, passionate about
+                leveraging technology to solve<br> real-world problems. Proficient in various tools, tech-
+                niques, and languages, including MS Office, HTML, CSS, Javascript, React, Next, and
+                Algorithms. I am eager to dive into the dynamic world of technology and grow.</p>
+  
+                <div  class="tab-title">
+                  <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                  <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                  <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+  
+                <div  class="tab-contents active-tab" id="skills">
+                  <ul>
+                    <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+                    <li><span>Web Development</span><br>Web App Development</li>
+                    <li><span>App Development</span><br>Building Andriod/Ios Apps</li>
+                  </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                  <ul>
+                    <li><span>2019 - 2019</span><br>Internship at Alpha Trading.</li>
+                    <li><span>2016 - 2017</span><br>Internship at UBL Bank, Pakistan.</li>
+                  </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                  <ul> 
+                    <li><span>2026</span><br>専門学校ニホン国際 IT かレッジ   卒業見込み </li>
+                    <li><span>2023</span><br>青葉外国語学院</li>
+                    <li><span>2017</span><br>Superior College Sambrial.</li>
+                  </ul>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+  
+      <!-- --------------Services----------------- -->
+  
+      <div data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="1000" id="services">
+        <div class="container">
+          <h1 class="sub-title">My Services</h1>
+          <div class="services-list">
+  
+            <div>
+              <i class="fa-solid fa-code"></i>
+              <h2>Web Design</h2>
+              <p> HTML, CSS, JavaScript, React.js,
+                  <br>Next.js, Python, SQL,
+                 VBA, Scratch.</p>
+                <!-- <a href="#">Learn more</a> -->
+            </div>
+  
+            <div>
+              <i class="fa-solid fa-crop"></i>
+              <h2>UI/UX Design</h2>
+              <p> HTML, CSS, JavaScript, React.js, <br> Next.js, Python, SQL,
+                 VBA, Scratch.</p>
+               <!-- <a href="#">Learn more</a> -->
+             </div>
+  
+             <div>
+              <i class="fa-brands fa-app-store-ios"></i>
+              <h2>App Design</h2>
+              <p> HTML, CSS, JavaScript, React.js,
+                  <br>Next.js, Java, Python, SQL,
+                 VBA, Scratch.</p>
+               <!-- <a href="#">Learn more</a> -->
+             </div>
+          </div>
+        </div>
+      </div>
+  
+  
+  <!-- --------------My Work---------------- -->
+  
+  <div data-aos="fade-zoom-in" data-aos-easing=" ease-in-block" data-aos-delay="300" data-aos-offset="0"  data-aos-duration ="1000" id="work">
+    <div class="container">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="img/work-1.jpg" alt="">
+          <div class="layer">
+            <h3>Weather App</h3>
+            <p>The app connects you to the talented people around the world.
+              Click on link to see more.</p>
+              <a href="../Weather App/index.html" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="img/work-2.JPG" alt="">
+          <div class="layer">
+            <h3>AI Image Generator</h3>
+            <p>This app generate images from inputs such as text prompts.
+              Click on link to see more.</p>
+              <a href="../Ai image generator/index.html" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="img/work-3.jpg" alt="">
+          <div class="layer">
+            <h3>Alpha Trading: Your Trusted Partner for Japanese Car Trade
+            </h3>
+            <p>A Website which shows that Alpha Trading specializes in the buying, selling, and exporting of top-tier cars from Japan to customers around the world.</p>
+              <a href="../Alpha Cars/Alpha_Trading.html" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <a href="" class="btn">See more</a>
+      <span class="space"></span>
+  
+    </div>
+  </div>
+  
+  <!-----------------Contact------------->
+  <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>
+          <p><i class="fa-solid fa-paper-plane"></i>zohaibalimughal27@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i></i>080-3144-2001</p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/zuhaib.alimughal.9"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/zohaibali7_/"><i class="fa-brands fa-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-line"></i></a>
+            <a href="https://www.linkedin.com/in/zohaibali0/"><i class="fa-brands fa-linkedin"></i></i></a>
+          </div>
+  
+          <a href="img/履歴書.xlsx" download class="btn btn2">Download CV</a>
+  
+        </div>
+        <div class="contact-right">
+          <form name="submit-to-google-sheet">
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="Email" placeholder="Your email" required>
+            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+          <span id="msg"></span>
+        </div>
+      </div>
+    </div>
+  
+    <!--Copy write-->
+  
+    <div class="copyright">
+      <p>Copyright ©All copyright reserved by Zohaib Ali</p>
+    </div>
+  </div>
+  
+  
+  
+  
+      <script>
+  
+          var tablinks = document.getElementsByTagName("tab-links");
+          var tabcontents = document.getElementsByClassName("tab-contents");
+  
+          function opentab(tabname){
+              for(tablink of tablinks){
+                  tablink.classList.remove("active-link");
+              }
+              for(tabcontent of tabcontents){
+                  tabcontent.classList.remove("active-tab");
+              }
+              event.currentTarget.classList.add("active-link");
+              document.getElementById(tabname).classList.add("active-tab");
+  }
+      </script>
+  
+      <script>
+  
+        var sidemenu = document.getElementById("sidemenu");
+  
+        function openmenu(){
+          sidemenu.style.right = "0";
+        }
+  
+        function closemenu(){
+          sidemenu.style.right = "-200px";
+        }
+
+        // Close menu after clicking a link (mobile UX improvement)
+    const menuLinks = document.querySelectorAll('#sidemenu a');
+        menuLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            sidemenu.style.right = "-200px";
+      });
+    });
+  
+      
+        /* Js for Google sheet */
+    
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbzsdC-AgKaNsgZ72_M-vNYsMcEALOmNTw3NXg3HZLbxEoNH33_W4bT_Z8QSPkqjjC1K/exec'
+      const form = document.forms['submit-to-google-sheet']
+      const msg = document.getElementById("msg")
+  
+      form.addEventListener('submit', e => {
+        e.preventDefault()
+        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+          .then(response => {
+            msg.innerHTML = "Message sent successfully"
+            setTimeout(function(){
+              msg.innerHTML = ""
+            },5000)
+            form.reset()
+          })
+          .catch(error => console.error('Error!', error.message))
+      })
+    </script>
+  
+
+
+
+
+
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.86/build/spline-viewer.js"></script>
+
+
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+          AOS.init();
+        </script>
+
+    </body>
+</html>
